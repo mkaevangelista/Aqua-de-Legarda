@@ -1,0 +1,5 @@
+.env
+aqua.db
+aqua.db-shm
+aqua.db-wal
+aqua.db-journal
